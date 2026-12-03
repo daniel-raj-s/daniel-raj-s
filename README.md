@@ -4,8 +4,8 @@
 
 > *I build quality systems that don't just find bugs, they investigate, explain, and fix them autonomously.*
 
-[![Live Portfolio](https://img.shields.io/badge/Live%20Portfolio-daniel--raj--s.github.io%2Fportfolio-00f2fe?style=for-the-badge&logo=github)](https://daniel-raj-s.github.io/portfolio/)
-[![ATS Resume](https://img.shields.io/badge/Resume-PDF%20Download-success?style=for-the-badge&logo=adobeacrobatreader)](https://daniel-raj-s.github.io/portfolio/resume/Daniel_Raj_S_SDET_Resume.pdf)
+[![Live Portfolio](https://img.shields.io/badge/Live%20Portfolio-danielraj.is--a.dev-00f2fe?style=for-the-badge&logo=github)](https://danielraj.is-a.dev/)
+[![ATS Resume](https://img.shields.io/badge/Resume-PDF%20Download-success?style=for-the-badge&logo=adobeacrobatreader)](https://danielraj.is-a.dev/resume/Daniel_Raj_S_SDET_Resume.pdf)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/danielraj2)
 [![Email](https://img.shields.io/badge/Email-danielraj2%40outlook.com-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:danielraj2@outlook.com)
 
@@ -65,7 +65,7 @@ I am an **Agentic Quality Engineer and Senior SDET** with 7+ years of experience
 
 ## 📬 Let's Connect
 
-- **Portfolio:** [daniel-raj-s.github.io/portfolio](https://daniel-raj-s.github.io/portfolio/)
+- **Portfolio:** [danielraj.is-a.dev](https://danielraj.is-a.dev/)
 - **LinkedIn:** [linkedin.com/in/danielraj2](https://linkedin.com/in/danielraj2)
 - **Email:** [danielraj2@outlook.com](mailto:danielraj2@outlook.com)
 - **Location:** Chennai, Tamil Nadu, India
